@@ -92,11 +92,14 @@
 | 3 | jsx:18,21 | Console Warning | className can receive false when the student fails. | Used ternary operator to return pass or fail as a string. |
 
 
-## 14-CourseCatalogueStates.jsx
+
+### 14 - CourseCatalogueStates.jsx
+
 | BUGS | FILE: LINE | TYPE | WHY IT IS WRONG | MY FIX |
 |---|---|---|---|---|
 | 1 | jsx:3 | Logic Error | Loading message was not returned from the if condition, so it was not displayed. | Added return before the p element. |
-| 2 | jsx:6 | Logic Error | Empty array is truthy in JavaScript, so !courses does not detect an empty list. | Used courses.length === 0 to check whether the array is empty. |
+| 2 | jsx:6 | Logic Error | Empty array is truthy in JavaScript, so it does not detect an empty list. | Used courses.length === 0 to check whether the array is empty. |
+
 
 
 ## 15-FeeStatusBadges.jsx
